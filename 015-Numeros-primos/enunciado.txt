@@ -1,0 +1,3 @@
+Números primos
+
+Escriba primos(n): retorna la lista de primos desde 2 hasta n, incluido. Luego imprima los del 1 al 100.

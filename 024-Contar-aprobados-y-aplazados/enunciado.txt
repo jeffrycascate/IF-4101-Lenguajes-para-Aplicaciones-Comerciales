@@ -1,0 +1,3 @@
+Contar aprobados y aplazados
+
+La primera entrada es la cantidad de estudiantes. Agregue el promedio del grupo.

@@ -1,0 +1,3 @@
+Factura con IVA
+
+Defina total_con_iva(items, iva=0.13). Cada ítem es una tupla (nombre, cantidad, precio en colones). Retorne el total con IVA redondeado a 2 decimales. Luego imprima una factura alineada con f-strings, una línea por producto y el total al final.

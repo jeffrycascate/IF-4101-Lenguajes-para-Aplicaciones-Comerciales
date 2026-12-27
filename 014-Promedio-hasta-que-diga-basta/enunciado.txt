@@ -1,0 +1,3 @@
+Promedio hasta que diga basta
+
+Pida números positivos y termine cuando llegue un cero o un negativo, que no se cuenta. Imprima el promedio.

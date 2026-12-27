@@ -1,0 +1,3 @@
+¿Aprobó el curso?
+
+Agregue un elif: de 60 a 69, "Va a ampliación".

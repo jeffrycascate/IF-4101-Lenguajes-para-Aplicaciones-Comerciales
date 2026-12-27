@@ -1,0 +1,3 @@
+El cajero automático
+
+Escriba procesar(saldo, opcion, monto=0), sin print ni input. Las opciones son "ver", "depositar" y "retirar". Retorna (saldo_nuevo, mensaje). Mensajes de error: Fondos insuficientes, Monto inválido (cero o negativo) y Opción inválida; en esos casos el saldo no cambia. Después agréguele el menú en VS Code.

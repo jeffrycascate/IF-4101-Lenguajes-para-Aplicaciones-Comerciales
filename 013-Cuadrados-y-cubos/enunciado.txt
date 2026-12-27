@@ -1,0 +1,3 @@
+Cuadrados y cubos
+
+Pida un número entero y muestre el cuadrado y el cubo de los 5 números que le siguen. Si escribe 3, empieza en 4: 16 y 64.

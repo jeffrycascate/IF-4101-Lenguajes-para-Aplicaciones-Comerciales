@@ -1,0 +1,3 @@
+Una variable que cambia
+
+Cree la variable suma con el valor 88 e imprímala. Luego súmele 12, guarde el resultado en la misma variable y vuelva a imprimirla.

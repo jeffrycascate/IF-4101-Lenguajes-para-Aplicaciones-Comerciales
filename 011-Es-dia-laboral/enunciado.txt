@@ -1,0 +1,3 @@
+¿Es día laboral?
+
+Pida un día del 1 (lunes) al 7 (domingo). Imprima Laboral, No laboral (sábado y domingo) o Día no válido. Use match.

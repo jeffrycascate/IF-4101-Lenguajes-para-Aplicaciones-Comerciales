@@ -1,0 +1,3 @@
+Factura del hotel
+
+Escriba factura_hotel(noches, adultos, ninos, desc_adulto=0, desc_nino=0). Cada persona paga 20 000 colones por noche; los descuentos son porcentajes de 0 a 100. Retorne el total con 13% de impuesto, o None si un descuento no es válido.

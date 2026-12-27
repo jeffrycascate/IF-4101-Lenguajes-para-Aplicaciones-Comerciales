@@ -1,0 +1,3 @@
+Simulador del PATH
+
+Windows recorre las carpetas del PATH en orden hasta encontrar el programa. Escriba buscar(programa, path, disco): path es un texto separado por ; y disco un diccionario carpeta → lista de archivos. Retorne la ruta completa del primer archivo encontrado o None.

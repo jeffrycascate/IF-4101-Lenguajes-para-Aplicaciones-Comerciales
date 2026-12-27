@@ -1,0 +1,3 @@
+¿Versión compatible?
+
+Escriba version_ok(v, minima="3.10"). Recibe un texto como la salida de python --version (por ejemplo "Python 3.12.1") y retorna True si la versión es igual o mayor que la mínima. Cuidado: como texto, "3.9" > "3.10".

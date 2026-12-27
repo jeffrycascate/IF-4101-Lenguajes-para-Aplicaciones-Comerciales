@@ -1,0 +1,3 @@
+La caja registradora
+
+Pida precios hasta que se escriba 0. Si el subtotal es de 50 000 o más, aplique 10% de descuento. Después sume el 13% de impuesto. Imprima, en este orden: cantidad de productos, subtotal y total.

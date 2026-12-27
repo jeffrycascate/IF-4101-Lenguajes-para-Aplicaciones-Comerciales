@@ -1,0 +1,3 @@
+Cuatro operaciones
+
+Pida dos números y muestre, en este orden, la suma, la resta, la multiplicación y la división.

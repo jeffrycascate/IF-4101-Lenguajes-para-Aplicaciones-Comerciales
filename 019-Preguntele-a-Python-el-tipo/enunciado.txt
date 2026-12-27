@@ -1,0 +1,3 @@
+Pregúntele a Python el tipo
+
+Agregue una variable bool y muestre su tipo.
