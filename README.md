@@ -5,16 +5,16 @@ Guía de práctica para la primera clase de Python del 4 de enero de 2027, Unive
 ## Cómo empezar
 
 1. Abre la carpeta del proyecto en VS Code con **Archivo → Abrir carpeta**.
-2. En la terminal integrada ejecuta `python --version`. Usa Python 3.10 o posterior para practicar `match`. En Windows, si el comando no funciona, prueba `py --version` y usa `py` en los comandos siguientes.
-3. En la paleta de comandos (Ctrl+Shift+P), elige **Python: Select Interpreter** y selecciona tu instalación.
-4. Abre la carpeta 001 y lee `enunciado.txt`. Crea allí un archivo llamado `main.py` y escribe tu solución. Guarda con Ctrl+S.
+2. Abre la terminal integrada en la raíz del proyecto. Ejecuta `uv --version` y después `uv run python --version`. El segundo comando prepara el entorno local `.venv` si hace falta. El proyecto admite Python 3.10 o posterior.
+3. En la paleta de comandos (Ctrl+Shift+P), elige **Python: Select Interpreter** y selecciona `.venv\Scripts\python.exe`.
+4. Lee `001-Su-primera-suma/enunciado.txt`. Crea `main.py` en esa carpeta, escribe tu solución y guarda con Ctrl+S.
 5. Desde la raíz del proyecto, ejecuta el archivo en PowerShell.
 
 ```powershell
-python .-Su-primera-suma\main.py
+uv run python .\001-Su-primera-suma\main.py
 ```
 
-Para el siguiente ejercicio cambia la ruta. Si ya estás dentro de la carpeta del ejercicio, basta con `python main.py`. Cuando el programa solicite datos, escribe un valor y pulsa Enter antes de introducir el siguiente.
+Para el siguiente ejercicio cambia la ruta. Si ya estás dentro de la carpeta del ejercicio, usa `uv run python main.py`. Cuando el programa solicite datos, escribe un valor y pulsa Enter antes de introducir el siguiente.
 
 ## Capítulo 2 · Variables, tipos y operadores
 

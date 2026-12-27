@@ -1,0 +1,19 @@
+version = 1
+revision = 5
+requires-python = ">=3.10"
+
+[manifest]
+members = [
+    "001-su-primera-suma",
+    "if4101",
+]
+
+[[package]]
+name = "001-su-primera-suma"
+version = "0.1.0"
+source = { editable = "001-Su-primera-suma" }
+
+[[package]]
+name = "if4101"
+version = "0.1.0"
+source = { virtual = "." }
