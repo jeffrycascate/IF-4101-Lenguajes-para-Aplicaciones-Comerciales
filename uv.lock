@@ -5,6 +5,8 @@ requires-python = ">=3.10"
 [manifest]
 members = [
     "001-su-primera-suma",
+    "002-una-variable-que-cambia",
+    "003-saludo-personalizado",
     "if4101",
 ]
 
@@ -12,6 +14,16 @@ members = [
 name = "001-su-primera-suma"
 version = "0.1.0"
 source = { editable = "001-Su-primera-suma" }
+
+[[package]]
+name = "002-una-variable-que-cambia"
+version = "0.1.0"
+source = { editable = "002-Una-variable-que-cambia" }
+
+[[package]]
+name = "003-saludo-personalizado"
+version = "0.1.0"
+source = { editable = "003-Saludo-personalizado" }
 
 [[package]]
 name = "if4101"

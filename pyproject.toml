@@ -7,4 +7,6 @@ dependencies = []
 [tool.uv.workspace]
 members = [
     "001-Su-primera-suma",
+    "002-Una-variable-que-cambia",
+    "003-Saludo-personalizado",
 ]
